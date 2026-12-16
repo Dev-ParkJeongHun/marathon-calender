@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T10:43+09:00",
- "count": 693,
+ "updated": "2026-12-17T02:12+09:00",
+ "count": 696,
  "races": [
   {
    "name": "2026 새해 일출런",
@@ -12408,6 +12408,25 @@
    "reg_end": "2027-04-04"
   },
   {
+   "name": "2027 무안 해안 노을길 걷기 및 마라톤",
+   "date": "2027-04-17",
+   "weekday": "토",
+   "location": "무안 낙지공원",
+   "courses": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "전국마라톤협회",
+   "phone": "042-638-1080",
+   "no": "42050",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42050",
+   "homepage": "http://https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e11e",
+   "open_now": true,
+   "reg_start": "2026-12-16",
+   "reg_end": "2027-03-31"
+  },
+  {
    "name": "제6회 산악울트라 UTMB,ITRA",
    "date": "2027-04-17",
    "weekday": "토",
@@ -12435,7 +12454,7 @@
     "5km",
     "15km"
    ],
-   "organizer": "한국장애인문화협회 등",
+   "organizer": "2027나눔레이스 조직위원회",
    "phone": "070-7722-1290",
    "no": "42008",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42008",
@@ -12443,6 +12462,25 @@
    "open_now": true,
    "reg_start": "2026-12-01",
    "reg_end": "2027-01-15"
+  },
+  {
+   "name": "2027 송도이봉주 마라톤",
+   "date": "2027-04-18",
+   "weekday": "일",
+   "location": "인천대학교 송도캠퍼스",
+   "courses": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "인천광역시육상연맹",
+   "phone": "00-1866-1718",
+   "no": "42049",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42049",
+   "homepage": "http://runsongdo.co.kr",
+   "open_now": false,
+   "reg_start": "2026-12-22",
+   "reg_end": "2027-03-19"
   },
   {
    "name": "제4회 무등산더블하트국제트레일런",
@@ -12516,7 +12554,7 @@
    "no": "41971",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=41971",
    "homepage": "http://www.phrun.co.kr/",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-12-17",
    "reg_end": "2027-01-31"
   },
@@ -12537,6 +12575,23 @@
    "open_now": false,
    "reg_start": "2027-01-06",
    "reg_end": "2027-02-14"
+  },
+  {
+   "name": "제5회 덕유산 육십령 구천동종주",
+   "date": "2027-05-02",
+   "weekday": "일",
+   "location": "육십령휴게소",
+   "courses": [
+    "33km"
+   ],
+   "organizer": "(사)한국산악마라톤연맹",
+   "phone": "02-424-2195",
+   "no": "42028",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42028",
+   "homepage": "http://koreatrail.net",
+   "open_now": true,
+   "reg_start": "2026-12-08",
+   "reg_end": null
   },
   {
    "name": "제20회 대전한밭 울트라마라톤",
