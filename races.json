@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:57+09:00",
+ "updated": "2026-12-18T07:00+09:00",
  "count": 699,
  "races": [
   {
@@ -11991,7 +11991,7 @@
    "no": "42052",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42052",
    "homepage": "http://www.koreaopenrace.com",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-12-18",
    "reg_end": "2027-01-31"
   },
