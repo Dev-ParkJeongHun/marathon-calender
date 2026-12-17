@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T14:46+09:00",
- "count": 696,
+ "updated": "2026-12-17T21:57+09:00",
+ "count": 699,
  "races": [
   {
    "name": "2026 새해 일출런",
@@ -11844,6 +11844,25 @@
    "reg_end": "2027-03-01"
   },
   {
+   "name": "서대문독립민주마라톤",
+   "date": "2027-03-01",
+   "weekday": "월",
+   "location": "서대문형무소공원",
+   "courses": [
+    "10km",
+    "5km",
+    "3.1km 걷기"
+   ],
+   "organizer": "서대문독립민주마라톤집행위",
+   "phone": "02-303-9130",
+   "no": "42051",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42051",
+   "homepage": "http://sdmrun.com",
+   "open_now": true,
+   "reg_start": "2026-12-17",
+   "reg_end": "2027-01-28"
+  },
+  {
    "name": "2027 안양천 새봄맞이 마라톤",
    "date": "2027-03-06",
    "weekday": "토",
@@ -11955,6 +11974,26 @@
    "open_now": true,
    "reg_start": "2026-12-07",
    "reg_end": "2027-01-08"
+  },
+  {
+   "name": "제5회 코리아 오픈 레이스",
+   "date": "2027-03-13",
+   "weekday": "토",
+   "location": "서울 뚝섬한강공원 수변광장",
+   "courses": [
+    "하프",
+    "10km",
+    "5km",
+    "마니아"
+   ],
+   "organizer": "컬처런",
+   "phone": "02-3210-1666",
+   "no": "42052",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42052",
+   "homepage": "http://www.koreaopenrace.com",
+   "open_now": false,
+   "reg_start": "2026-12-18",
+   "reg_end": "2027-01-31"
   },
   {
    "name": "2027 부산다대포마라톤",
@@ -12156,7 +12195,7 @@
    "phone": "052-271-8701",
    "no": "42007",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42007",
-   "homepage": "http://www.ulsanmaeilmara.com",
+   "homepage": "http://marathon.iusm.co.kr",
    "open_now": false,
    "reg_start": "2027-01-01",
    "reg_end": "2027-02-21"
@@ -12368,6 +12407,25 @@
    "open_now": false,
    "reg_start": "2026-12-21",
    "reg_end": "2026-04-11"
+  },
+  {
+   "name": "2027 부안해변마라톤",
+   "date": "2027-04-11",
+   "weekday": "일",
+   "location": "부안군 변산해수욕장",
+   "courses": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "부안군육상연맹",
+   "phone": "010-0625-9898",
+   "no": "42053",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42053",
+   "homepage": "http://buan.myrunup.kr",
+   "open_now": false,
+   "reg_start": "2026-12-30",
+   "reg_end": "2027-01-31"
   },
   {
    "name": "2027 인천k-마라톤",
