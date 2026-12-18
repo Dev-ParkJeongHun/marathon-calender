@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:38+09:00",
+ "updated": "2026-12-19T06:55+09:00",
  "count": 699,
  "races": [
   {
@@ -11402,7 +11402,7 @@
    "no": "41944",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=41944",
    "homepage": "http://ysmarathon.co.kr/info/summary",
-   "open_now": true,
+   "open_now": false,
    "reg_start": "2026-11-09",
    "reg_end": "2026-12-18"
   },
