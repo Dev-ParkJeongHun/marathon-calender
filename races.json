@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T14:04+09:00",
- "count": 699,
+ "updated": "2026-12-19T20:58+09:00",
+ "count": 700,
  "races": [
   {
    "name": "2026 새해 일출런",
@@ -12595,6 +12595,26 @@
    "open_now": false,
    "reg_start": "2027-01-11",
    "reg_end": "2027-02-15"
+  },
+  {
+   "name": "2027 서천마라톤",
+   "date": "2027-04-24",
+   "weekday": "토",
+   "location": "서천종합운동장",
+   "courses": [
+    "하프",
+    "10km",
+    "5km",
+    "3km가족런"
+   ],
+   "organizer": "서천군체육회. 서천육상연맹",
+   "phone": "02-2647-4488",
+   "no": "42055",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42055",
+   "homepage": "http://scrun.co.kr/",
+   "open_now": false,
+   "reg_start": "2026-12-22",
+   "reg_end": "2027-02-28"
   },
   {
    "name": "2027 통일기원포항마라톤",
