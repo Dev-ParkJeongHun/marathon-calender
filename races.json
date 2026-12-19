@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:58+09:00",
+ "updated": "2026-12-20T01:59+09:00",
  "count": 700,
  "races": [
   {
@@ -11275,8 +11275,8 @@
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=41994",
    "homepage": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
    "open_now": false,
-   "reg_start": "2026-11-24",
-   "reg_end": "2026-12-01"
+   "reg_start": null,
+   "reg_end": null
   },
   {
    "name": "경주 통포트레일",
