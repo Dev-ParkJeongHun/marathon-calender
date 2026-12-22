@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:30+09:00",
+ "updated": "2026-12-22T22:55+09:00",
  "count": 700,
  "races": [
   {
@@ -11524,6 +11524,7 @@
    "weekday": "토",
    "location": "고흥만 수변노을공원",
    "courses": [
+    "하프",
     "10km",
     "5km"
    ],
@@ -11625,7 +11626,7 @@
    "no": "41877",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=41877",
    "homepage": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-09-16",
    "reg_end": "2026-12-20"
   },
@@ -12056,7 +12057,8 @@
    "location": "이천종합운동장",
    "courses": [
     "하프",
-    "10km"
+    "10km",
+    "5km"
    ],
    "organizer": "이천시체육회",
    "phone": "042-638-1080",
@@ -12341,7 +12343,7 @@
     "풀",
     "하프",
     "10km",
-    "5km"
+    "4km"
    ],
    "organizer": "전국마라톤협회",
    "phone": "042- 638-1080",
@@ -12485,7 +12487,7 @@
    "reg_end": "2027-03-31"
   },
   {
-   "name": "제6회 산악울트라 UTMB,ITRA",
+   "name": "제6회 산악울트라 UTMB,ITRA트래킹",
    "date": "2027-04-17",
    "weekday": "토",
    "location": "수서역7번출구",
@@ -12747,7 +12749,7 @@
    "reg_end": "2027-05-15"
   },
   {
-   "name": "제39회지리산UTMB INDEX/ITRA국제",
+   "name": "제39회UTMB INDEX/ITRA지리산트레킹",
    "date": "2027-05-16",
    "weekday": "일",
    "location": "화엄사주차징 성삼재 중산리",
@@ -12916,7 +12918,7 @@
    "reg_end": "2026-11-27"
   },
   {
-   "name": "제40회UTMBINDEX/ITRA 지리산 종주",
+   "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
    "date": "2027-08-15",
    "weekday": "일",
    "location": "화엄사 성삼재 중산리",
