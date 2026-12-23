@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:41+09:00",
+ "updated": "2026-12-24T07:53+09:00",
  "count": 710,
  "races": [
   {
@@ -11473,7 +11473,7 @@
    "no": "42064",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42064",
    "homepage": "http://winterrun.co.kr",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-12-24",
    "reg_end": "2027-01-15"
   },
@@ -12350,7 +12350,7 @@
    "reg_end": null
   },
   {
-   "name": "2027 영암벚꽃마라톤",
+   "name": "2027 영암벚꽃전국마라톤대회",
    "date": "2027-04-03",
    "weekday": "토",
    "location": "왕인박사유적지 일원",
