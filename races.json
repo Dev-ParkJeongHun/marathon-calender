@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:58+09:00",
+ "updated": "2026-12-24T22:46+09:00",
  "count": 710,
  "races": [
   {
@@ -11443,24 +11443,6 @@
    "reg_end": "2027-01-10"
   },
   {
-   "name": "광주 무등산트레일",
-   "date": "2027-01-17",
-   "weekday": "일",
-   "location": "증심사버스종점 표지석앞",
-   "courses": [
-    "20km",
-    "12km"
-   ],
-   "organizer": "파브코리아/명품",
-   "phone": "010-3526-9120",
-   "no": "41642",
-   "url": "http://www.roadrun.co.kr/schedule/view.php?no=41642",
-   "homepage": "http://www.mtrailrun.kr/",
-   "open_now": true,
-   "reg_start": "2026-12-06",
-   "reg_end": "2027-01-16"
-  },
-  {
    "name": "2027 똥바람 알통구보대회",
    "date": "2027-01-23",
    "weekday": "토",
@@ -11990,6 +11972,23 @@
    "open_now": true,
    "reg_start": "2026-11-10",
    "reg_end": "2027-01-06"
+  },
+  {
+   "name": "서울 관악산트레일",
+   "date": "2027-03-07",
+   "weekday": "일",
+   "location": "낙성공원동상앞(낙성대로77)",
+   "courses": [
+    "14km"
+   ],
+   "organizer": "파브코리아/명품",
+   "phone": "010-3526-9120",
+   "no": "41642",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=41642",
+   "homepage": "http://www.mtrailrun.kr/",
+   "open_now": true,
+   "reg_start": "2026-12-06",
+   "reg_end": "2027-01-16"
   },
   {
    "name": "제15회 안중근 평화 마라톤",
