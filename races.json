@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:46+09:00",
+ "updated": "2026-12-25T07:50+09:00",
  "count": 710,
  "races": [
   {
@@ -12092,7 +12092,9 @@
    "weekday": "일",
    "location": "성주별고을운동장",
    "courses": [
-    "추후안내"
+    "하프",
+    "10km",
+    "5km"
    ],
    "organizer": "성주군체육회",
    "phone": "054-931-1414",
@@ -12418,7 +12420,7 @@
    "no": "42065",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42065",
    "homepage": "http://www.xn--js0b99nl8d01ed7b48jylb.kr/",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-12-25",
    "reg_end": "2027-03-15"
   },
