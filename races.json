@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:48+09:00",
+ "updated": "2026-12-26T21:56+09:00",
  "count": 710,
  "races": [
   {
@@ -11297,24 +11297,6 @@
    "reg_end": null
   },
   {
-   "name": "경주 통포트레일",
-   "date": "2026-12-27",
-   "weekday": "일",
-   "location": "경주남산 통일전주차장",
-   "courses": [
-    "18km",
-    "10km"
-   ],
-   "organizer": "명품트레일런",
-   "phone": "010-3526-9120",
-   "no": "41787",
-   "url": "http://www.roadrun.co.kr/schedule/view.php?no=41787",
-   "homepage": "http://www.mtrailrun.kr/",
-   "open_now": true,
-   "reg_start": "2026-08-29",
-   "reg_end": "2026-12-26"
-  },
-  {
    "name": "2027 제11회 새해일출런",
    "date": "2027-01-01",
    "weekday": "금",
@@ -11800,6 +11782,24 @@
    "open_now": true,
    "reg_start": "2026-11-17",
    "reg_end": "2027-01-20"
+  },
+  {
+   "name": "부산 회동호트레일",
+   "date": "2027-02-28",
+   "weekday": "일",
+   "location": "선한청지기교회앞 소공원",
+   "courses": [
+    "20km",
+    "12km"
+   ],
+   "organizer": "명품트레일런",
+   "phone": "010-3526-9120",
+   "no": "41787",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=41787",
+   "homepage": "http://www.mtrailrun.kr/",
+   "open_now": true,
+   "reg_start": "2026-08-29",
+   "reg_end": "2026-12-26"
   },
   {
    "name": "전북특별자치도 3.1절 마라톤",
