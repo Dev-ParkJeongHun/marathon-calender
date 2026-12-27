@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:39+09:00",
+ "updated": "2026-12-27T22:09+09:00",
  "count": 710,
  "races": [
   {
@@ -12352,24 +12352,6 @@
    "reg_end": null
   },
   {
-   "name": "2027 제2회 영암벚꽃전국마라톤대회",
-   "date": "2027-04-03",
-   "weekday": "토",
-   "location": "왕인박사유적지 일원",
-   "courses": [
-    "10km",
-    "5km"
-   ],
-   "organizer": "영암군,영암군체육회",
-   "phone": "00-1600-4525",
-   "no": "42060",
-   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42060",
-   "homepage": "http://yeongamrun.kr/",
-   "open_now": false,
-   "reg_start": "2026-12-28",
-   "reg_end": "2027-01-31"
-  },
-  {
    "name": "버닝런 2027",
    "date": "2027-04-03",
    "weekday": "토",
@@ -12405,6 +12387,24 @@
    "open_now": true,
    "reg_start": "2026-12-02",
    "reg_end": null
+  },
+  {
+   "name": "제2회 영암벚꽃전국마라톤대회",
+   "date": "2027-04-03",
+   "weekday": "토",
+   "location": "왕인박사유적지 일원",
+   "courses": [
+    "10km",
+    "5km"
+   ],
+   "organizer": "영암군,영암군체육회",
+   "phone": "00-1600-4525",
+   "no": "42060",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42060",
+   "homepage": "http://yeongamrun.kr/",
+   "open_now": false,
+   "reg_start": "2026-12-28",
+   "reg_end": "2027-01-31"
   },
   {
    "name": "2027 서울봄꽃레이스",
