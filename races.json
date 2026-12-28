@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:13+09:00",
+ "updated": "2026-12-28T15:18+09:00",
  "count": 710,
  "races": [
   {
@@ -12358,10 +12358,10 @@
    "location": "한강공원 여의도 너른들판",
    "courses": [
     "10km",
-    "5km",
-    "7km"
+    "7km",
+    "5km"
    ],
-   "organizer": "(주)비즈한국",
+   "organizer": "비즈한국(일요신문사)",
    "phone": "070-7706-1011",
    "no": "42013",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42013",
@@ -13101,7 +13101,7 @@
    "reg_end": "2026-11-27"
   },
   {
-   "name": "제40회UTMBINDEX/ITRA 지리산트레킹",
+   "name": "제40회UTMBINDEX/ITRA지리산트레킹",
    "date": "2027-08-15",
    "weekday": "일",
    "location": "화엄사 성삼재 중산리",
