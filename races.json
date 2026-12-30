@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T15:14+09:00",
- "count": 716,
+ "updated": "2026-12-30T23:18+09:00",
+ "count": 718,
  "races": [
   {
    "name": "2026 새해 일출런",
@@ -12953,6 +12953,23 @@
    "reg_end": "2027-04-16"
   },
   {
+   "name": "FAAB 한강 브릿지런",
+   "date": "2027-05-15",
+   "weekday": "토",
+   "location": "구리 한강 시민공원",
+   "courses": [
+    "65km"
+   ],
+   "organizer": "파브코리아",
+   "phone": "010-3526-9120",
+   "no": "42079",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42079",
+   "homepage": "http://www.mtrailrun.kr/",
+   "open_now": true,
+   "reg_start": "2026-12-30",
+   "reg_end": "2027-05-14"
+  },
+  {
    "name": "2027 아산 이봉주 희망나눔 마라톤",
    "date": "2027-05-16",
    "weekday": "일",
@@ -13253,6 +13270,25 @@
    "open_now": false,
    "reg_start": "2027-07-01",
    "reg_end": "2027-08-31"
+  },
+  {
+   "name": "제20회 가평자라섬 전국 마라톤",
+   "date": "2027-09-26",
+   "weekday": "일",
+   "location": "가평자라섬 행사장",
+   "courses": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "가평군체육회, 세계일보",
+   "phone": "02-2467-4488",
+   "no": "42078",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42078",
+   "homepage": "http://gprun.com/",
+   "open_now": false,
+   "reg_start": "2027-03-08",
+   "reg_end": "2027-05-31"
   },
   {
    "name": "이봉주 보스턴제패기념 제27회 홍성마라톤",
