@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:12+09:00",
+ "updated": "2026-12-31T23:28+09:00",
  "count": 720,
  "races": [
   {
@@ -12436,7 +12436,7 @@
     "10km",
     "5km"
    ],
-   "organizer": "MBN, 매일경제",
+   "organizer": "MBN, 매일경제, JCI 상주청년회의소",
    "phone": "02-6052-0221",
    "no": "42081",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42081",
@@ -12958,9 +12958,10 @@
    "weekday": "토",
    "location": "대덕구 장동 계족산 황토길입구",
    "courses": [
+    "하프",
     "10km",
-    "50K",
-    "28K"
+    "65K",
+    "50K"
    ],
    "organizer": "사단법인 대전산악연맹",
    "phone": "042-544-3809",
