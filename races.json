@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T08:36+09:00",
- "count": 718,
+ "updated": "2026-12-31T15:12+09:00",
+ "count": 720,
  "races": [
   {
    "name": "2026 새해 일출런",
@@ -12102,7 +12102,7 @@
    "no": "42005",
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=42005",
    "homepage": "http://sjmelon.kr",
-   "open_now": false,
+   "open_now": true,
    "reg_start": "2026-12-21",
    "reg_end": "2026-12-31"
   },
@@ -12427,6 +12427,25 @@
    "reg_end": "2027-01-31"
   },
   {
+   "name": "2027 MBN 상주 벚꽃 마라톤",
+   "date": "2027-04-04",
+   "weekday": "일",
+   "location": "상주시민운동장",
+   "courses": [
+    "하프",
+    "10km",
+    "5km"
+   ],
+   "organizer": "MBN, 매일경제",
+   "phone": "02-6052-0221",
+   "no": "42081",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42081",
+   "homepage": "http://marathon-mbnsj.com",
+   "open_now": false,
+   "reg_start": "2027-01-04",
+   "reg_end": "2027-01-31"
+  },
+  {
    "name": "2027 서울봄꽃레이스",
    "date": "2027-04-04",
    "weekday": "일",
@@ -12673,7 +12692,7 @@
    "reg_end": "2027-03-31"
   },
   {
-   "name": "제4회 아산신정호 트레일",
+   "name": "제4회 아산신정호 울트라 트레일런",
    "date": "2027-04-17",
    "weekday": "토",
    "location": "아산신정호 국민관광지",
@@ -12899,6 +12918,24 @@
    "reg_end": "2027-02-14"
   },
   {
+   "name": "2027 나눔 레이스 인 고양",
+   "date": "2027-05-02",
+   "weekday": "일",
+   "location": "고양종합운동장(예정)",
+   "courses": [
+    "하프",
+    "10km"
+   ],
+   "organizer": "나눔레이스조직위",
+   "phone": "02-2135-1297",
+   "no": "42080",
+   "url": "http://www.roadrun.co.kr/schedule/view.php?no=42080",
+   "homepage": "http://k-player.or.kr/goyang2027",
+   "open_now": true,
+   "reg_start": "2026-12-30",
+   "reg_end": "2027-01-30"
+  },
+  {
    "name": "제5회 덕유산 육십령 구천동종주",
    "date": "2027-05-02",
    "weekday": "일",
@@ -12958,7 +12995,8 @@
    "weekday": "토",
    "location": "구리 한강 시민공원",
    "courses": [
-    "65km"
+    "65km",
+    "15km"
    ],
    "organizer": "파브코리아",
    "phone": "010-3526-9120",
