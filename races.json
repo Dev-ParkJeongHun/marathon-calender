@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:47+09:00",
+ "updated": "2027-01-02T04:48+09:00",
  "count": 111,
  "races": [
   {
@@ -18,8 +18,8 @@
    "url": "http://www.roadrun.co.kr/schedule/view.php?no=41942",
    "homepage": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
    "open_now": false,
-   "reg_start": "2026-10-28",
-   "reg_end": "2026-12-14"
+   "reg_start": null,
+   "reg_end": null
   },
   {
    "name": "제19회 전국새해알몸마라톤",
